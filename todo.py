@@ -18,7 +18,7 @@ while True:
     elif choice == "2":
         task = input("Enter new task: ")
         tasks.append(task)
-        print("Task added!")
+        print("✅ Task added successfully!")
 
     elif choice == "3":
         for i, task in enumerate(tasks):
